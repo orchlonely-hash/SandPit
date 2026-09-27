@@ -5,7 +5,7 @@ import React from "react";
 export default function Complain() {
   return (
     <>
-      <h1>Hello</h1>
+      <h1>Wassup</h1>
     </>
   );
 }

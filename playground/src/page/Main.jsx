@@ -5,8 +5,7 @@ import quiz from "../components/quiz"
 
 export default function Main() {
   return (
-    <>
-      <quiz />
-    </>
+    <div className="w-50 h-200 flex justify-center bg-white" />
+
   );
 }
