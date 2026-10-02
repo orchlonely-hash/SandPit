@@ -1,7 +1,12 @@
 import React from "react";
 import Vocablury from "./Vocablury"
+import { useState } from "react";
 
 export default function Quiz({className = ""}) {
+
+    const [selectedOption, setSelectedOption] = useState("katakana");
+    const [isOpen, setIsOpen] = useState(false);
+
     return(
         <div className={`border rounded-3xl gap-4 w-fit ${className}`}>
             <p className="text-2xl mb-3 w-fit ">You wanna go?</p>
@@ -13,11 +18,14 @@ export default function Quiz({className = ""}) {
                 <option value="hiragana" className="text-black">hiragana</option>
                 <option value="kanji" className="text-black">kanji</option>
                 </select>
-                <button className="w-auto px-7 pb-3 pt-2 text-xl border rounded-xl align-middle focus:outline-0 focus:ring-1 focus:ring-white"
+                <button onClick={() => setIsOpen(true)} className="w-auto px-7 pb-3 pt-2 text-xl border rounded-xl align-middle focus:outline-0 focus:ring-1 focus:ring-white"
                 >play</button>
                 <div></div>
                 <div></div>
             </div>
+            <main>
+                {isOpen && <QuizStart />}
+            </main>
         </div>
 );
 }
