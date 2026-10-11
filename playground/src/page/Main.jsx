@@ -11,6 +11,7 @@ export default function Main() {
   return (
 <div className="w-full h-auto flex justify-center m-0 px-10 flex-col">
   <main>
+    {/* {(directory === "/" || directory === "/Home") && <Main />} */}
     {directory === "/Library" && <Library />}
     {directory === "/Complain" && <Complain />}
   </main>
