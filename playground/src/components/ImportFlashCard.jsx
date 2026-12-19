@@ -16,12 +16,15 @@ export default function ImportFlashCard() {
 
         <input value={ inputValue }
         onChange={(e) => setInputValue(e.target.value)}
-          className="w-100 h-20 text-2xl border-gray-300 border-2 rounded-md text-white text-center"
+          className="w-100 h-20 text-2xl border-gray-300 border-2 rounded-md text-white text-center focus:outline-none focus:ring-1 focus:ring-white"
           placeholder="input"
         ></input>
 
-        <button className="text-gray-300 border-gray-300 border-2 w-full rounded-md"
-        onClick={() => setSavedInputs([...savedInputs, inputValue])}>Save</button>
+        <button className="text-gray-300 border-gray-300 border-2 w-full rounded-md focus:outline-none focus:ring-1 focus:ring-white text-2xl"
+          onClick={() => setSavedInputs([...savedInputs, inputValue])}
+        >
+          Save
+        </button>
 
       </div>
     </div>

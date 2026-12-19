@@ -2,7 +2,7 @@ import React from "react";
 import Complain from "../page/Complain"
 import Library from "../page/Library"
 import Quiz from "../components/quiz"
-import useNavigation from "../hooks/navigation";
+// import useNavigation from "../hooks/navigation";
 
 export default function Main() {
 
@@ -11,7 +11,7 @@ export default function Main() {
   return (
 <div className="w-full h-auto flex justify-center m-0 px-10 flex-col">
   <main>
-    {/* {(directory === "/" || directory === "/Home") && <Main />} */}
+    {(directory === "/" || directory === "/Home") &&  <Main />}
     {directory === "/Library" && <Library />}
     {directory === "/Complain" && <Complain />}
   </main>
@@ -27,13 +27,13 @@ export default function Main() {
     <nav className="grid-cols-2 grid gap-10 mx-56 ">
 
       <button 
-      onClick={() => navigateTo("/Library")}
+      // onClick={() => navigateTo("/Library")}
       className="w-auto px-7 pb-3 pt-2 text-3xl border border-white rounded-2xl align-middle focus:outline-none focus:ring-1 focus:ring-white cursor-pointer"
       >Library
       </button>
 
       <button
-      onClick={() => navigateTo("/Complain")} 
+      // onClick={() => navigateTo("/Complain")} 
       className="w-auto px-7 pb-3 pt-2 text-3xl border rounded-2xl align-middle focus:outline-0 focus:ring-1 focus:ring-white"
       >Complain
       </button>
