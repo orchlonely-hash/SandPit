@@ -44,6 +44,8 @@ export default function Main() {
     
     <Quiz className="mt-16 px-4 pt-3 pb-4 self-center" />
 
+    <iframe src="https://discord.com/widget?id=1497904896975044700&theme=dark" width="350" height="500" allowtransparency="true" frameborder="0" sandbox="allow-popups allow-popups-to-escape-sandbox allow-same-origin allow-scripts">
+    </iframe>
   </div>
   
 </div>
